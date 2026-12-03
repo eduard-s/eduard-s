@@ -69,6 +69,7 @@ The science packages use the `@esmirnov.ai` npm scope.
 
 Nematic game supplies a reusable React component and a standalone demo.
 Explore Liquid, Nematic, and Solid structures with ions, fields, and local brushes.
+The magnetic field controls show all three planes and highlight the active one.
 The model uses relative scales for play and explanation.
 
 On desktop, the field uses about 52% of the component width.
@@ -78,7 +79,7 @@ On narrow screens, the controls appear below it.
 Install the component in a React app.
 
 ```sh
-npm install @esmirnov.ai/nematic-game@0.3.1
+npm install https://github.com/eduard-s/nematic-game/releases/download/v0.3.5/esmirnov.ai-nematic-game-0.3.5.tgz
 ```
 
 Import the component and its stylesheet.
@@ -105,12 +106,13 @@ You can change the source to add your own tools and visual effects.
 Expose flexible DNA to UV, X-rays, heat, electric fields, or oxidants.
 Add antioxidants, filters, shields, and repair.
 The atomic view shows electron excitation, ionization, and bond changes.
+Choose a species directly, or open the detailed explorer to choose a challenge, edit type, or amino acid.
 The model uses illustrative settings. It does not predict physical doses or health effects.
 
 Install the package in a React app.
 
 ```sh
-npm install @esmirnov.ai/dna-mutation-explorer@0.4.1
+npm install https://github.com/eduard-s/dna-mutation-explorer/releases/download/v0.4.6/esmirnov.ai-dna-mutation-explorer-0.4.6.tgz
 ```
 
 Import the component and its stylesheet.
@@ -137,7 +139,7 @@ Its illustrative settings do not predict personal fertility.
 Install the package in a React app.
 
 ```sh
-npm install @esmirnov.ai/sperm-lab@0.4.1
+npm install @esmirnov.ai/sperm-lab@0.4.5
 ```
 
 Import the component and its stylesheet.
@@ -165,7 +167,7 @@ To examine tumor growth, enter the volumes from three scans and the time between
 Install the package in a React app.
 
 ```sh
-npm install @esmirnov.ai/cancer-lab@0.3.0
+npm install @esmirnov.ai/cancer-lab@0.3.1
 ```
 
 ## Use ToolBoundary
